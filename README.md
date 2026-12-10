@@ -18,7 +18,7 @@ I used generative AI (primarily Grok and similar tools) as a learning and produc
 - Project 7 Chapter 16: Natural Language Processing<br>
 <br>
 ### Link to the Project Notebooks:<br>
-https://drive.google.com/file/d/1rcqw5QlZaGDXVC7WueecSvEzL56MKkKr/view?usp=sharing<br>
+https://drive.google.com/drive/folders/14nAHuN2wBWH4hc2XKAp1jZgyAnpgaUA7?usp=sharing<br>
 <br>
 ---
 *Portfolio prepared for recruiters, academic committees, and professional review. All notebooks are viewable by anyone with the link.*
